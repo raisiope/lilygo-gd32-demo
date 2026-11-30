@@ -54,18 +54,6 @@ fn main() -> ! {
     let miso = gpioa.pa6.into_floating_input();
     let mosi = gpioa.pa7.into_alternate_push_pull();
 
-    // let spi = Spi::spi0(
-    //     dp.SPI0,
-    //     (sck, miso, mosi),
-    //     &mut afio,
-    //     Mode {
-    //         polarity: Polarity::IdleLow,
-    //         phase: Phase::CaptureOnFirstTransition,
-    //     },
-    //     8.mhz(),
-    //     &mut rcu,
-    // );
-
     let spi = Spi::spi0(
         dp.SPI0,
         (sck, miso, mosi),
